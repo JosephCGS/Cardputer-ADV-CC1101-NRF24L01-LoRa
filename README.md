@@ -1,3 +1,6 @@
+https://firmware.etrabox.cn/
+
+Link to the latest firmware. Open the link and select the appropriate version to install. Use Microsoft Edge or Google Chrome to translate the page into Russian.
 After installing the firmware, you need to reset the system. Here is the reset method.
 
 config>System Config>Advanced>Factory Reset
